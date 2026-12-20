@@ -1,0 +1,11 @@
+
+title = "Placement ZTCG Internship Secret Scanning"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow only explicitly approved synthetic test fixtures"
+paths = [
+  '''(^|/)tests/fixtures/.*'''
+]
