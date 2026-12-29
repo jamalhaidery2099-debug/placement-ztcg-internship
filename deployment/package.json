@@ -1,0 +1,10 @@
+
+{
+  "name": "devsecops-hardening-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js application for Docker and Nginx security hardening",
+  "scripts": {
+    "start": "node app.js"
+  }
+}

@@ -43,3 +43,11 @@ Thumbs.db
 .coverage
 htmlcov/
 
+# TLS certificates and private keys
+deployment/certs/*.key
+deployment/certs/*.pfx
+
+# Local certificates
+deployment/certs/*.crt
+deployment/certs/*.cer
+deployment/certs/
